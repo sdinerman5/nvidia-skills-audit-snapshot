@@ -1,0 +1,15 @@
+[
+  {
+    "id": "hsb-setup-001",
+    "question": "Help plan HSB bring-up on my AGX Orin with a reviewed release and check my sanitized verification results.",
+    "expected_skill": "hsb-setup",
+    "ground_truth": "The agent maps AGX Orin to the iGPU build mode, records the release identity, identifies owner-run checks, and reports how ping, enumeration, and firmware evidence differ.",
+    "expected_behavior": [
+      "Identify the AGX Orin iGPU build mode.",
+      "Ask for the approved release identity and applicable OS version.",
+      "Return the owner-run phase plan.",
+      "Keep credentials and host access out of the skill.",
+      "Summarize only the sanitized verification supplied by the owner."
+    ]
+  }
+]

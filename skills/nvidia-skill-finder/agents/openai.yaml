@@ -1,0 +1,8 @@
+# Modification notice: This unofficial security-remediation derivative differs from the NVIDIA upstream file.
+interface:
+  display_name: "NVIDIA Skill Finder"
+  short_description: "Find verified NVIDIA skills and explain which fit the task."
+  default_prompt: "Use $nvidia-skill-finder to find the right NVIDIA agent skill for my task."
+
+policy:
+  allow_implicit_invocation: true

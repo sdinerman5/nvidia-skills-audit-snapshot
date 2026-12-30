@@ -1,0 +1,18 @@
+# Modification notice: This unofficial security-remediation derivative differs from the NVIDIA upstream file.
+name: tao-setup-nvidia-gpu-host
+type: platform
+actions:
+  check_docker:
+    description: Read-only probe of the Docker-backend host GPU runtime (NVIDIA driver, CUDA toolkit, NVIDIA Container Toolkit).
+    command: bash skills/tao-setup-nvidia-gpu-host/scripts/setup-nvidia-gpu-host.sh --backend docker --check-only
+    mode: passthrough
+    inputs: {}
+    outputs:
+      runtime_status: {type: text}
+  check_kubernetes:
+    description: Read-only probe of a Kubernetes GPU worker host's runtime (NVIDIA driver, CUDA toolkit, NVIDIA Container Toolkit).
+    command: bash skills/tao-setup-nvidia-gpu-host/scripts/setup-nvidia-gpu-host.sh --backend kubernetes --check-only
+    mode: passthrough
+    inputs: {}
+    outputs:
+      runtime_status: {type: text}
